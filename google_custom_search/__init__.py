@@ -18,5 +18,5 @@ __all__ = [
 ]  # noqa: F405
 
 
-__version__ = "3.1.0"
+__version__ = "3.1.0a1"  # PEP 440
 __author__ = "mc-fdc-dev"
