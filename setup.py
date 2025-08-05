@@ -22,7 +22,24 @@ def _get_version(filename):
 
 extras_require = {
     "async": [
+        # keep for backwards compatibility before introducing httpx option
         "aiohttp>=3.8.1"
+    ],
+    "aiohttp": [
+        # for clients preferring aiohttp
+        "aiohttp>=3.8.1"
+    ],
+    "httpx": [
+        # for clients preferring httpx
+        "httpx>=0.24.0"
+    ],
+    "test": [
+        "pytest",
+        "pytest-asyncio"
+    ],
+    "all": [
+        "aiohttp>=3.8.1",
+        "httpx>=0.24.0"
     ]
 }
 

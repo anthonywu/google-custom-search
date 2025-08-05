@@ -1,6 +1,7 @@
+from pprint import pprint
 from google_custom_search import CustomSearch, RequestsAdapter
 
 
-customsearch = CustomSearch(RequestsAdapter("apikey", "engine_id"))
-for item in customsearch.search("python"):
-    print(item.title)
+customsearch = CustomSearch(RequestsAdapter())
+for item in customsearch.search("pip install google-custom-search"):
+    pprint(item.data)
